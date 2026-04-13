@@ -1,2 +1,3 @@
 langchain
-langchain-groq
+langchain_groq
+python_dotenv

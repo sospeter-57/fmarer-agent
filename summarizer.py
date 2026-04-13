@@ -1,10 +1,13 @@
 import sys
 import os
 from langchain_groq import ChatGroq
-from langchain.schema import HumanMessage, SystemMessage
+from langchain.messages import HumanMessage, SystemMessage
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # --- Config ---
-GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "your-groq-api-key-here")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 MODEL = "llama-3.3-70b-versatile"
 
 # --- Load LLM ---
